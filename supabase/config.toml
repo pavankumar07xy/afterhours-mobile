@@ -1,0 +1,6 @@
+[functions.send-project-push]
+verify_jwt = false
+
+[functions.delete-client]
+# The handler validates the bearer token and database admin authorization.
+verify_jwt = false
